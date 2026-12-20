@@ -3,24 +3,34 @@
   <name>Gravship Thruster No Blocked Patch</name>
   <packageId>Lilly.GravshipThrusterNoBlocked</packageId>
   <author>Lilly</author>
-  <url>https://github.com/lilly1987/</url>
-  <supportedVersions>
-    <li>1.6</li>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/GravshipThrusterNoBlockedPatch</url>
+  <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>중력 부양선(Gravship) 엔진의 실내·벽 막힘 판정을 무시합니다.
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>중력 부양선(Gravship)의 추진기(Gravship Thruster)가 실내에 있거나 주변에 벽·장애물이 있어도 막힌 것으로 판정되지 않도록 하는 Harmony 패치입니다. 추진기 자체의 배치나 주변 구조물을 변경하는 대신, 추진기의 막힘 및 실외 여부 검사 결과를 조정합니다.
 
-엔진이 실내에 있거나 벽 근처에 있어도 막힌 것으로 처리되지 않게 하는 Harmony 패치입니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.7</modVersion>
+[주요 기능]
+• 막힘 판정 무시: 패치가 활성화되면 CompGravshipThruster.IsBlocked가 false를 반환합니다. 추진기가 벽이나 다른 차폐 조건 때문에 막힌 것으로 처리되지 않습니다.
+• 실외 판정 강제: CompGravshipThruster.IsOutdoors가 true를 반환하도록 하여 실내 여부에 따른 추진기 제한을 우회합니다.
+• 설정 토글: 모드 옵션의 onPatch 체크박스로 패치 적용 여부를 켜거나 끌 수 있습니다. onDebug는 모드 로그 출력용 설정입니다.
+
+[적용 범위 및 주의]
+• 변경 대상은 Gravship 추진기의 IsBlocked 및 IsOutdoors 검사입니다. 벽, 지붕, 지형 또는 다른 건물의 실제 배치 상태를 바꾸지 않습니다.
+• 패치를 끄면 해당 메서드는 원래 게임 로직을 실행합니다.
+• Harmony가 필요합니다. 게임 및 DLC가 제공하는 Gravship 추진기 기능을 대상으로 하며, 다른 추진기와 관계없는 구조물의 막힘 판정은 수정하지 않습니다.
+
+English
+A Harmony patch for Gravship thrusters. When enabled, it changes the thruster checks so a thruster is not considered blocked and is treated as outdoors.
+
+[Features]
+• Overrides CompGravshipThruster.IsBlocked to return false.
+• Overrides CompGravshipThruster.IsOutdoors to return true.
+• The **onPatch** checkbox in Mod Settings enables or disables these overrides. **onDebug** controls diagnostic logging.
+
+The patch changes the checks used by Gravship thrusters; it does not remove walls, roofs, or terrain, and does not change the actual placement of nearby objects. Disabling the patch restores the original game checks. Harmony is required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/GravshipThrusterNoBlockedPatch#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.8</modVersion>
 </ModMetaData>
