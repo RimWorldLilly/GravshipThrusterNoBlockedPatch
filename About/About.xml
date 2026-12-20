@@ -19,6 +19,8 @@
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>앤진의 실내 또는 벽 판정 무시</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+  <description>중력 부양선(Gravship) 엔진의 실내·벽 막힘 판정을 무시합니다.
+
+엔진이 실내에 있거나 벽 근처에 있어도 막힌 것으로 처리되지 않게 하는 Harmony 패치입니다.</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.7</modVersion>
 </ModMetaData>
