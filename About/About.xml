@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Gravship Thruster No Blocked Patch</name>
   <packageId>Lilly.GravshipThrusterNoBlocked</packageId>
   <author>Lilly</author>
   <url>https://github.com/RimWorldLilly/GravshipThrusterNoBlockedPatch</url>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
@@ -32,5 +33,5 @@ A Harmony patch for Gravship thrusters. When enabled, it changes the thruster ch
 The patch changes the checks used by Gravship thrusters; it does not remove walls, roofs, or terrain, and does not change the actual placement of nearby objects. Disabling the patch restores the original game checks. Harmony is required.
 
 More details &amp; source code: https://github.com/RimWorldLilly/GravshipThrusterNoBlockedPatch#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.8</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.9</modVersion>
 </ModMetaData>
